@@ -1,0 +1,375 @@
+/* PALET WARNA
+Oranye Terang: #F97306
+Jingga: #F76C3B
+Kuning Keemasan: #F6A400
+Oranye Lembut: #F89C43
+Abu Gelap: #4E4E4E
+*/
+
+/* RESET DASAR */
+body, h1, h2, h3, h4, p, ul, ol {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff7ef;
+    color: #333;
+}
+
+/* GRID UTAMA */
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar content"
+        "footer footer";
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #F97306, #F6A400);
+    color: white;
+    padding: 15px 40px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* KIRI HEADER */
+.header-left h1 {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* KANAN HEADER */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* NAVIGASI BUTTON */
+.header-right nav {
+    display: flex;
+    gap: 10px;
+}
+.header-right nav button {
+    background-color: white;
+    color: #F97306;
+    border: none;
+    border-radius: 20px;
+    padding: 7px 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.header-right nav button:hover {
+    background-color: #4E4E4E;
+    color: white;
+    transform: scale(1.05);
+}
+
+.header-btn:hover {
+    background-color: #F97306;
+    color: #fff;
+    transform: scale(1.08);
+}
+
+/* SIDEBAR */
+.sidebar {
+    grid-area: sidebar;
+    background: #fff;
+    border-right: 3px solid #F6A400;
+    padding: 25px 20px;
+    text-align: center;
+}
+.sidebar .foto-profil {
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #F6A400;
+}
+.sidebar h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #F97306;
+}
+.sidebar p {
+    margin: 10px 0;
+}
+.sidebar h4 {
+    margin-top: 25px; /* jarak antara email dan media sosial */
+    color: #4E4E4E;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar a {
+    color: #F76C3B;
+    text-decoration: none;
+    font-weight: 500;
+}
+.sidebar a:hover {
+    color: #F6A400;
+}
+
+/* KONTEN */
+.content {
+    grid-area: content;
+    padding: 30px;
+    background-color: #fffaf4;
+}
+
+/* FLEXBOX DI KONTEN UTAMA */
+.flex-section {
+    display: flex;
+    justify-content: left; 
+    align-items: center;
+    background: #FFE5B4;
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    border: 2px solid #F6A400;
+}
+
+/* ANTAR SECTION */
+section {
+    margin-bottom: 50px;
+}
+section h2 {
+    color: #F97306;
+    border-bottom: 2px solid #F6A400;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* TABEL */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #F76C3B;
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: #FFF2E3;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    background: #F97306;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background: #F6A400;
+    color: #4E4E4E;
+}
+
+/* FOOTER */
+.footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 15px;
+    background-color: #4E4E4E;
+    color: #fff;
+    font-size: 14px;
+}
+
+/* LOGO SEKOLAH */
+.logo-pendidikan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+.logo-pendidikan img {
+    width: auto;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.logo-pendidikan img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.edu-item img {
+    height: 150px;         
+    width: auto;         
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* BAGIAN RIWAYAT PENDIDIKAN */
+.logo-pendidikan {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px; /* jarak antar logo */
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.edu-item {
+    text-align: center;
+    width: 205px; 
+    min-height: 250px;
+}
+
+.edu-item img {
+    width: 175px;            /* pastikan semua kotak sama lebar */
+    height: 175px;           /* dan sama tinggi */
+    object-fit: contain;     /* gambar tetap proporsional di dalam kotak */
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.edu-item img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* TEKS DI BAWAH LOGO */
+.edu-text {
+    margin-top: 10px;       
+    font-size: 14px;
+    color: #4E4E4E;
+    line-height: 1.4;
+}
+/*nama sekolah*/
+.edu-text b {
+    color: #F97306;    
+    display: block;
+    margin-top: 2px;
+}
+
+/*jurusan*/
+.edu-text i {
+    color: #F6A400;      
+    font-style: italic;
+    display: block;
+    margin-top: 2px;
+}
+
+/* BAGIAN HOBI */
+.hobi-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* DAFTAR HOBI */
+.hobi-list {
+    flex: 1;
+    font-size: 16px;
+    color: #4E4E4E;
+}
+.hobi-list ol {
+    padding-left: 20px;
+}
+.hobi-list li {
+    margin-bottom: 10px;
+}
+
+/* FOTO HOBI */
+.hobi-foto {
+    flex: 2;
+    display: flex;
+    justify-content: right;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.hobi-foto img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hobi-foto img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* MEDIA SOSIAL */
+.sidebar .social-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+.sidebar .social-links li {
+    margin: 8px 0;
+}
+.sidebar .social-links a {
+    color: #F76C3B;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+.sidebar .social-links a:hover {
+    color: #4E4E4E;
+    transform: scale(1.05);
+}
+
+/* UKURAN & WARNA IKON */
+.sidebar .social-links i {
+    font-size: 20px;
+    color: #F97306;
+    transition: color 0.3s ease;
+}
+.sidebar .social-links a:hover i {
+    color: #4E4E4E;
+}
